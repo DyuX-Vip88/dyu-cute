@@ -8,7 +8,7 @@
 
 <h2>
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Rabbit%20Face.png" width="32"/> 
-  chào cậu, mình là <span style="color:#ff8fab">bé Melody</span> 
+  Hiii cậu , mình là <span style="color:#f8c1e1"> DyuX </span> 
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Rabbit%20Face.png" width="32"/>
 </h2>
 
@@ -39,7 +39,7 @@
 
 ---
 
-### 🌷 những thứ mình đang dùng (toàn màu hồng sữa)
+### 🌷 những màu mình đang dùng ><
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-ffb6c1?style=for-the-badge&logo=html5&logoColor=white"/>
@@ -52,7 +52,7 @@
 
 ---
 
-### 🐰 thống kê dịu dàng
+### 🐰 thống kê dịu dàng nhaa
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=rose_pine&hide_border=true&bg_color=fff7fa&title_color=ff8fab&icon_color=ff8fab&text_color=7a6a7a&border_radius=12" height="168"/>
